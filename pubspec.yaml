@@ -1,0 +1,41 @@
+name: apprendre_flutter_tp
+description: "TP Flutter : 15 leçons, des exercices et un projet."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0 # leçon Internet
+  shared_preferences: ^2.5.0 # leçon Garder des données
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  # Polices dans le projet : l'app s'affiche bien même sans Internet.
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/roboto-regular.ttf
+        - asset: fonts/roboto-bold.ttf
+          weight: 700
+    - family: RobotoCondensed
+      fonts:
+        - asset: fonts/robotocondensed-bold.ttf
+          weight: 700
+    - family: RobotoMono
+      fonts:
+        - asset: fonts/robotomono-regular.ttf
